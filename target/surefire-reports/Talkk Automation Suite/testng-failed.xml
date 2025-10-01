@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Talkk Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Talkk Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.talkk.tests.UniqueIDTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testSubmitUniqueId"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.talkk.tests.UniqueIDTest -->
+      <class name="com.talkk.tests.LoginTest">
+        <methods>
+          <include name="testValidLogin"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.talkk.tests.LoginTest -->
+    </classes>
+  </test> <!-- Talkk Tests(failed) -->
+</suite> <!-- Failed suite [Talkk Automation Suite] -->
