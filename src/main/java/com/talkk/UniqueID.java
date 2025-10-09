@@ -6,7 +6,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class UniqueID {
-    private WebDriver driver;
+     WebDriver driver;
 
     // Locators (⚡ update with correct attributes from your app DOM)
     @FindBy(xpath = "//input[@type='text']")
@@ -15,9 +15,10 @@ public class UniqueID {
     @FindBy(xpath = "//button[@type= \"submit\"]")
     private WebElement submitButton;
 
-	/*
-	 * @FindBy(id = "successMsg") private WebElement successMessage;
-	 */
+	
+	  @FindBy(id = "successMsg")
+	  private WebElement successMessage;
+	 
 
     // Constructor
     public UniqueID(WebDriver driver) {
@@ -28,16 +29,16 @@ public class UniqueID {
     // Actions
     public void enterUniqueId(String uniqueId) {
         uniqueIdInput.click();
-        uniqueIdInput.sendKeys("talkklite");
+        uniqueIdInput.sendKeys(uniqueId);
     }
 
     public void clickSubmit() {
         submitButton.click();
     }
 
-    // Validation
-    /*public boolean isUniqueIdSubmitted() {
-        // Example: check if success message is displayed
-        return successMessage.isDisplayed();*/
-    }
+	/*
+	 * // Validation public boolean isUniqueIdSubmitted() { // Example: check if
+	 * success message is displayed return successMessage.isDisplayed(); }
+	 */
+}
 

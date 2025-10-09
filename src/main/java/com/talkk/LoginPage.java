@@ -6,7 +6,9 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class LoginPage {
-    private WebDriver driver;
+     WebDriver driver;
+    
+    
 
     // Locators (update ids/xpaths/css according to your DOM)
     @FindBy(xpath = "//input[@name= 'email']")
@@ -39,9 +41,6 @@ public class LoginPage {
         loginButton.click();
     }
 
-    // Validation
-	/*
-	 * public boolean isLoginSuccessful() { // Example: check URL or dashboard
-	 * element return driver.getCurrentUrl().contains("dashboard"); }
-	 */
+    
+	 
 }

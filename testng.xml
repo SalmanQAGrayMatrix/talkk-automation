@@ -3,8 +3,10 @@
 <suite name="Talkk Automation Suite">
     <test name="Talkk Tests">
         <classes>
-            <class name="com.talkk.tests.LoginTest"/>
-            <class name="com.talkk.tests.UniqueIDTest"/>
+           
+          
+          
+             <class name= "com.talkk.tests.BotSelectionTest"/>
         </classes>
     </test>
 </suite>

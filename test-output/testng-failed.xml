@@ -3,20 +3,13 @@
 <suite name="Failed suite [Talkk Automation Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Talkk Tests(failed)">
     <classes>
-      <class name="com.talkk.tests.UniqueIDTest">
+      <class name="com.talkk.tests.BotSelectionTest">
         <methods>
           <include name="setUp"/>
-          <include name="testSubmitUniqueId"/>
+          <include name="selection"/>
           <include name="tearDown"/>
         </methods>
-      </class> <!-- com.talkk.tests.UniqueIDTest -->
-      <class name="com.talkk.tests.LoginTest">
-        <methods>
-          <include name="testValidLogin"/>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- com.talkk.tests.LoginTest -->
+      </class> <!-- com.talkk.tests.BotSelectionTest -->
     </classes>
   </test> <!-- Talkk Tests(failed) -->
 </suite> <!-- Failed suite [Talkk Automation Suite] -->
